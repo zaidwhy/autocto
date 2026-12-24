@@ -76,8 +76,8 @@ ranked files are where bugs were fixed; that comparison against a bug history ha
 
 Five analyzer modules over two inputs (`git log --numstat` and the source tree), plus a
 stdlib import resolver, a shared directory-skip rule and a thin CLI. Each module is pure
-functions plus one `analyze_repo` that does the I/O, and `git` is an injectable seam so tests
-never shell out.
+functions plus one `analyze_repo` that does the I/O, and `git` is an injectable seam so
+unit tests can pass in a log as text. The CLI tests and two hotspots tests run real git.
 
 | Module | Role |
 |---|---|

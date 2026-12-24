@@ -83,6 +83,7 @@ where FILE is JSON with `title`, optional `rationale`, and `changes`.
 
 ## Injectable seams
 
-`hotspots` and `maintenance_cost` take `git_log_fn` so tests never shell out to real git.
+`hotspots` and `maintenance_cost` take `git_log_fn` so unit tests can pass in a log as text;
+the CLI tests and two hotspots tests run real git.
 `architectural_debt` and `migration_plan` need no git seam. See `CONTRIBUTING.md` for the
 pattern.
